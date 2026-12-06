@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.ehcache.org/v3">
+  <cache-template name="hibernate-default">
+    <expiry><ttl unit="minutes">60</ttl></expiry>
+    <heap unit="entries">10000</heap>
+  </cache-template>
+</config>
